@@ -37,6 +37,7 @@ here i will solve and upload solutions of leetcode and gfg coding Problems for m
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/sejalnamdev/Leetcode-GFG/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0206-reverse-linked-list](https://github.com/sejalnamdev/Leetcode-GFG/tree/master/0206-reverse-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -46,4 +47,8 @@ here i will solve and upload solutions of leetcode and gfg coding Problems for m
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sejalnamdev/Leetcode-GFG/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/sejalnamdev/Leetcode-GFG/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
